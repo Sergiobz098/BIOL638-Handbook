@@ -1,5 +1,5 @@
 
-# Chapter: R
+# Chapter: R 
 
 ## Introduction
 
@@ -460,16 +460,3 @@ ggsave(
 ```r
 sessionInfo()
 ```
-
-This command records the R version and loaded packages, improving computational reproducibility.
-
----
-
-## References and Useful Resources
-
-- [R Project](https://www.r-project.org/)
-- [Bioconductor](https://bioconductor.org/)
-- [edgeR Documentation](https://bioconductor.org/packages/edgeR/)
-- [limma Documentation](https://bioconductor.org/packages/limma/)
-- [ggplot2 Documentation](https://ggplot2.tidyverse.org/)
-- [Harvard Chan Bioinformatics Core](https://hbctraining.github.io/)
