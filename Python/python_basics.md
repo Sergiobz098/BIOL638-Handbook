@@ -75,3 +75,18 @@ with open("samples.txt", "r") as file:
 - Python indexing starts at zero.
 - Use comments to explain important steps.
 - Test code with small input files before using large datasets.
+
+## Error Handling
+
+The `try` and `except` statements help prevent a program from crashing when an error happens.
+
+```python
+try:
+    read_count = int(input("Enter read count: "))
+    print(read_count)
+except ValueError:
+    print("Please enter a number.")
+```
+
+If the user enters a letter instead of a number, Python displays an error message instead of crashing. This is useful when working with data that may contain invalid values.
+
